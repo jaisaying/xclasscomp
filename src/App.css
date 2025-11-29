@@ -1,38 +1,84 @@
 .App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+  background-color: white;
   min-height: 100vh;
   display: flex;
-  flex-direction: column;
   align-items: center;
+  align-items: flex-start;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  padding: 20px;
+}
+
+.card {
+  background-color: #f8f9fa;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 40px 30px;
+  min-width: 300px;
+  border: 1px solid #e9ecef;
+  margin-top: -50px;
+}
+
+.counter-heading {
+  color: #000000;
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+  /* margin-top: 50px; */
+  text-align: center;
+  font-weight: 600;
+}
+
+.counter-container {
+  /* text-align: left; */
+  top: auto;
+  bottom: auto;
+}
+
+.count-display {
+  font-size: 1.8rem;
+  margin-bottom: 25px;
+  color: #495057;
+  font-weight: 500;
+  text-align: left;
+}
+
+.button-container {
+  display: flex;
+  gap: 12px;
+  /* justify-content: center; */
+  text-align: left;
+}
+
+.increment-btn, .decrement-btn {
+  padding: 12px 24px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  min-width: 100px;
+}
+
+.increment-btn {
+  background-color: #28a745;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.increment-btn:hover {
+  background-color: #218838;
+  transform: translateY(-2px);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.decrement-btn {
+  background-color: #dc3545;
+  color: white;
+}
+
+.decrement-btn:hover {
+  background-color: #c82333;
+  transform: translateY(-2px);
+}
+
+.increment-btn:active, .decrement-btn:active {
+  transform: translateY(0);
 }
